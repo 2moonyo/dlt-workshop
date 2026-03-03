@@ -1,0 +1,58 @@
+# dlt secrets and credentials
+secrets.toml
+*.secrets.toml
+.dlt/secrets.toml
+
+# dlt working dirs
+.dlt/profile-name
+.dlt/.var
+_local/
+
+# Databases
+*.duckdb
+*.duckdb.wal
+*.wal
+
+# Python
+__pycache__/
+*.py[oc]
+*.pyc
+*.pyd
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Lock files
+uv.lock
+poetry.lock
+pixi.lock
+.pixi/
+Pipfile.lock
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+
+# pyenv
+.python-version
+
+# Ruff
+.ruff_cache/
